@@ -1,15 +1,15 @@
 Package: acloud
-Version: 1.0.0
+Version: 1.0.1
 Architecture: arm64
 Maintainer: Aruba <support@aruba.it>
-Installed-Size: 17867
+Installed-Size: 23115
 Homepage: https://github.com/Arubacloud/acloud-cli
 Priority: optional
 Section: 
-Filename: pool/main/a/acloud/acloud_1.0.0_arm64.deb
-Size: 5791134
-SHA256: 2c4f9070cef16404393304ec97798f616880a36f0c5ec47400d41aeadf73d6ee
-SHA1: 60c02f07a08fb4a68271dfbfc869681ef9420edc
-MD5sum: 6b4397f411c0690b637687f2e4259557
+Filename: pool/main/a/acloud/acloud_1.0.1_arm64.deb
+Size: 7259684
+SHA256: fa5c6283e6d91f1907570b1bb3bf78d440c52757be18fe0bf494025b45355239
+SHA1: 28d6e02f4b591d54c59eed3962f015f8bf97de1d
+MD5sum: 9d0a66762e37fdb8757292611657e6fe
 Description: Official CLI for Aruba Cloud — manage cloud resources from the terminal
 

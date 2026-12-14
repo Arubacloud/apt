@@ -1,28 +1,28 @@
 Origin: Arubacloud
 Label: Arubacloud CLI
 Codename: stable
-Date: Mon, 22 Jun 2026 08:51:13 UTC
+Date: Mon, 14 Dec 2026 13:48:10 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Official apt repository for the Aruba Cloud CLI
 MD5Sum:
- 5965b53d03c53b71ea04bfa77130ab71 535 main/binary-amd64/Packages
- fbb138da265e6d9de2947372edc50ad4 394 main/binary-amd64/Packages.gz
+ ef3fff5d7699616b6243b5987287a046 505 main/binary-amd64/Packages
+ efb36aa06b21f2e1babf84b5085be5e1 381 main/binary-amd64/Packages.gz
  636000d4bcc69aa5fceb64aa129b2e7a 138 main/binary-amd64/Release
- 781c31188d6662f549296454b8b9b259 505 main/binary-arm64/Packages
- 4e4217e336d4954d0fdc1cdc3cd4d9ec 384 main/binary-arm64/Packages.gz
+ 5bb28be86bfa0028188c7251c1704b8f 505 main/binary-arm64/Packages
+ 021c4cd3a05f366a0fcf0c530946de81 383 main/binary-arm64/Packages.gz
  61fc6236e9336fb9171495de91b44ae5 138 main/binary-arm64/Release
 SHA1:
- b98f6d564c6302525596a4643dfe4e606b716bec 535 main/binary-amd64/Packages
- f1230adfbd0f892b685e2278b3ce7db0fa594f62 394 main/binary-amd64/Packages.gz
+ d69f0e7cc4a78c282256efa3409795723b297d47 505 main/binary-amd64/Packages
+ a37f7d4a1784556318e76309ec6d642baa69a4c1 381 main/binary-amd64/Packages.gz
  de94732130ba244943000bf5e7d521bb61358606 138 main/binary-amd64/Release
- 5d17d0e80a2e91ad390bdf437e626f0a15b8e244 505 main/binary-arm64/Packages
- 03608992ce828c79c0973886df07865e36495f4f 384 main/binary-arm64/Packages.gz
+ 12f2a6d119c6a16f85d4ba8944488dcaa236b1fd 505 main/binary-arm64/Packages
+ 3addf03f79e659c04131dbf0a4a64c9e57f7ac97 383 main/binary-arm64/Packages.gz
  bcfd70dffa6d22f2cc5421642f85a707f1f01f1d 138 main/binary-arm64/Release
 SHA256:
- ad0a17cff7e929788f44d89a3a59cb6ed1cf8d57bf64fb6475a4fe2c442b7cdd 535 main/binary-amd64/Packages
- cabec87ae87046c05901eacdbd4c007c70ec489fb49ecea96f1c0c6fc607979f 394 main/binary-amd64/Packages.gz
+ ade1c6c9e65ae35c12d6681b40e8fd75c24a754c3f4bc34ace3a0d01380f2afc 505 main/binary-amd64/Packages
+ 3c3f51fc429a5e21719a3027c5111e9965264f4fe76edfe5e04fd6cb105a048a 381 main/binary-amd64/Packages.gz
  166502adb448832a1c5dff4b12cc0ba680f53fb92667b948cc7358272a45fe3c 138 main/binary-amd64/Release
- acaf0e6bc16f2a099aa533a0d826915da38afa10a2b774a7df7f7e477fdc13bc 505 main/binary-arm64/Packages
- a8b45b9748ba757ab4f88a76618130bdaeb53793e0d2db5c85c0260974a7c670 384 main/binary-arm64/Packages.gz
+ 8b85d95945bae1f0649880b05ca139cfda54614a46b35dcd83a71ff7c308d22e 505 main/binary-arm64/Packages
+ 113987e31fd2d59860b125fd52f4762ddb87ea277cbaf63104935a1e6ac2f3da 383 main/binary-arm64/Packages.gz
  af683bb57cc79474883bb7310deec85daa6088466c15516766a601105cd9cac3 138 main/binary-arm64/Release
